@@ -1,1 +1,41 @@
+# Python geçici dosyaları
+__pycache__/
+*.py[cod]
+.pytest_cache/
 
+# Python sanal ortamları
+.venv/
+venv/
+
+# Şifreler ve gizli bilgiler
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Sistem kayıtları
+*.log
+
+# Ağ trafiği kayıtları
+*.pcap
+*.pcapng
+
+# Sanal makine dosyaları
+*.vmdk
+*.vdi
+*.qcow2
+*.vhdx
+
+# Kod editörü ayarları
+.vscode/
+.idea/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+
+# Derleme ve paketleme dosyaları
+build/
+dist/
+*.egg-info/
