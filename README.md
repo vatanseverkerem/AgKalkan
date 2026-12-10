@@ -2,9 +2,7 @@
 
 ## Proje Hakkında
 
-AĞKALKAN, savunma sanayisinden ilham alarak ağ güvenliği,
-siber güvenlik, ağ otomasyonu ve güvenli haberleşme
-üzerine geliştirdiğim bir simülasyon projesidir.
+AĞKALKAN; güvenli ağ mimarisi, siber tehdit tespiti, ağ otomasyonu ve haberleşme güvenliği üzerine geliştirdiğim bir simülasyon projesidir.
 
 ## Projenin Amacı
 
